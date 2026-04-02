@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: arial, sans-serif;
+  background: #98DFAF;
+  min-height: 100vh;
+  background-size: cover;
+}
+
+.note {
+  width: 320px;
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  text-align: center;
+  border-radius: 10px;
+  background: url('https://static.vecteezy.com/system/resources/previews/037/152/677/non_2x/sticky-note-paper-background-free-png.png');
+  background-size: cover;
+  height: 450px;
+}
+
+.note p {
+  font-size: 20px;
+  margin-top: 29px;
+}
+
+.note h1 {
+  font-size: 35px;
+}
+
+.notes {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  gap: 5em;
+  flex-wrap: wrap;
+  padding: 20px 0 0 0;
+}
+
+.login-box {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background: #2F2F2F;
+}
+
+.login-box form {
+  padding: 20px 30px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  background: #424242;
+  color: #fff;
+  border-radius: 13px;
+  width: 350px;
+}
+
+.login-box form h1 {
+  margin-bottom: 30px;
+  font-size: 45px;
+}
+
+.login-box form input,
+textarea {
+  padding: 10px 20px;
+  width: 100%;
+  background: #565656;
+  border: none;
+  outline: none;
+  border-radius: 6px;
+  height: 40px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.login-box form button {
+  padding: 10px 20px;
+  width: 100%;
+  background: #FE5F5A;
+  border: none;
+  color: #fff;
+  border-radius: 1000px;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.login-box form p {
+  color: #9f9f9f;
+}
+
+span {
+  color: #FE5F5A;
+  cursor: pointer;
+}
+
+.create-box {
+  background: #4df582;
+}
+
+.create-box form {
+  background: #76ffa1;
+  color: #000;
+  width: 500px;
+}
+
+.create-box form input {
+  background: #9bffba;
+  color: #000;
+  font-size: 25px;
+  padding: 30px 40px;
+}
+
+.create-box form textarea {
+  background: #9bffba;
+  color: #000;
+  font-size: 20px;
+  padding: 30px 40px;
+  resize: none;
+  height: auto;
+}
+
+.create-box form input:nth-child(2) {
+  text-align: center;
+}
+
+.create-box form button {
+  background: #0bff58;
+  color: #000;
+}
